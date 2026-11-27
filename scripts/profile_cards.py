@@ -1,4 +1,4 @@
-"""Generates profile/activity.svg and profile/trophies.svg in the hero-banner style.
+"""Generates profile/trophies.svg (activity_svg() is kept but currently unused) in the hero-banner style.
 
 Runs in the "Update profile cards" workflow. Needs GH_TOKEN (STATS_TOKEN, so private
 contributions count) and USERNAME. `python3 scripts/profile_cards.py --mock` renders sample data.
@@ -166,7 +166,6 @@ def trophies_svg(s):
 def main():
     stats = mock() if "--mock" in sys.argv else fetch(os.environ["USERNAME"], os.environ["GH_TOKEN"])
     OUT.mkdir(exist_ok=True)
-    (OUT / "activity.svg").write_text(activity_svg(stats["days"]))
     (OUT / "trophies.svg").write_text(trophies_svg(stats))
     print({k: v for k, v in stats.items() if k != "days"})
 

@@ -34,10 +34,6 @@
 </p>
 
 <p align="center">
-  <img src="./profile/activity.svg" alt="Contribution activity" width="100%" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/snake.svg" />

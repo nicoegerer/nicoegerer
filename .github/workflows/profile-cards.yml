@@ -24,8 +24,8 @@ jobs:
           path: profile/stats.svg
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }} # STATS_TOKEN = PAT mit repo + read:user -> private Repos zählen mit
 
-      # --- Aktivitäts-Graph + Trophäen (eigenes Skript, gleicher Look wie das Banner) ---
-      - name: Activity graph and trophies
+      # --- Trophäen (eigenes Skript, gleicher Look wie das Banner) ---
+      - name: Trophies
         run: python3 scripts/profile_cards.py
         env:
           GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
