@@ -40,3 +40,7 @@
     <img alt="Contribution snake" src="./profile/snake.svg" />
   </picture>
 </p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=nicoegerer&style=flat-square&color=1f6feb&label=profile+views" alt="Profile views" />
+</p>
