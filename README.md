@@ -27,7 +27,6 @@
 
 <p align="center">
   <img src="./profile/stats.svg" alt="GitHub stats" height="170" />
-  <img src="./profile/top-langs.svg" alt="Top languages" height="170" />
 </p>
 
 <p align="center">
