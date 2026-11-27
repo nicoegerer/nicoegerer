@@ -1,0 +1,75 @@
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # täglich nachts
+  workflow_dispatch: # manuell über den Actions-Tab
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+
+      # --- Stats-Karten (Farben passend zum Hero-Banner) ---
+      - name: Stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=a371f7&border_color=30363d&border_radius=12
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide=html,css&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=a371f7&border_color=30363d&border_radius=12
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      # --- Projekt-Karten ---
+      - name: Pin JumpJump
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=JumpJump&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=a371f7&border_color=30363d&border_radius=12
+          path: profile/pin-jumpjump.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin ImageConverter
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=ImageConverter&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=a371f7&border_color=30363d&border_radius=12
+          path: profile/pin-imageconverter.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin GarminTool
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=GarminTool&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=a371f7&border_color=30363d&border_radius=12
+          path: profile/pin-garmintool.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      # --- Contribution-Snake (hell + dunkel) ---
+      - name: Contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            profile/snake.svg?palette=github-light&color_snake=#8250df&color_dots=#ebedf0,#b6d4fe,#79b8ff,#2f81f7,#1f6feb
+            profile/snake-dark.svg?palette=github-dark&color_snake=#a371f7&color_dots=#161b22,#0e2a55,#1f4f99,#1f6feb,#58a6ff
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git commit -m "Update profile cards" || exit 0
+          git push

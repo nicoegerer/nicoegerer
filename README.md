@@ -1,30 +1,39 @@
-```text
-             .:::::::                 nico@egerer ------------------------------------------------
-         :;ii111111111i;::            OS: ......................................... Windows, Linux
-      ::i11111111111111111i;.         Host: ....................... Reiser Simulation and Training
-    :i11111111111111111111111;        Role: ........................ Apprentice Software Developer
-   :1111i11ii11111111111111111i       Focus: ................. C++, simulation, technical software
-  :11111::;;;:;iii;;;iiiiii1111;      Graduation: .................................... August 2027 
-  ;1111::::::::::::::::::::i111i
-  ;11i::::::::::::::::::::::111i      Languages.Code: ........................ C++, C#, TypeScript
-  ;11;:::;;::::::::::::;;::::11i      Frameworks: ............. Qt, GL Studio, .NET, React, raylib
-  :11:::::::  ::::::  .::::::11:      Tools: .............................. Git, CMake, Qt Creator
- .::i::::       ::       ::::i:::     Languages.Spoken: .......................... German, English
- ::C:::::    CC :: CC     ::::C::
-  ::;::::      ::::      :::::;:.     Hobbies.Software: ................. Games, tools, automation
-   ::::::::::::::::::::::::::::.      Hobbies.Offline: ............... Triathlon, mountains, piano
-     :::::::::::CC;::::::::::
-      ::::::::::::::::::::::          Contact ----------------------------------------------------
-       :::::::CCCCCC;::::::.          Website: ..................................... nicoegerer.de
-        CC::::::::::::::;C            Email: ................................ GitHub@nicoegerer.de
-      ;C@@C::::::::::::C8@Ci:         LinkedIn: .................................. /in/nico-egerer
-  ,ifGG0@8@CC:::::::::C8@880GCt;
-;fG00GGG888@8CCC:::CC0@88@GGGG00C1    Projects ---------------------------------------------------
-G0GGGGGGG8800080CCC00008@0GGGGGGG0    JumpJump: ....................... C++ / raylib / WebAssembly
-GGGGGGGGGGGGGGGG080GGGGGGGGGGGGGGG    ImageConverter: .................................. C# / .NET
-GGGGGGGGGGGGGGGGG00GGGGGGGGGGGGG0G    GarminTool: ................... Next.js / React / TypeScript
-GG0GGGGGGGGGGGGGGG0GGGGGGGGGGGGG0G    ChargeRoute: .............. React / TypeScript (in progress)
-GG0GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
-```
+<p align="center">
+  <img src="./profile/hero.svg" alt="Nico Egerer – Apprentice Software Developer" width="100%" />
+</p>
 
-[Portfolio](https://nicoegerer.de) · [LinkedIn](https://www.linkedin.com/in/nico-egerer/) · [Email](mailto:GitHub@nicoegerer.de) · [Play JumpJump](https://jumpjump.nicoegerer.de/)
+<p align="center">
+  <a href="https://nicoegerer.de"><img src="https://img.shields.io/badge/nicoegerer.de-161b22?style=for-the-badge&labelColor=161b22&color=161b22&logo=googlechrome&logoColor=58a6ff" alt="nicoegerer.de" /></a>
+  <a href="https://www.linkedin.com/in/nico-egerer/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&labelColor=161b22&color=161b22" alt="LinkedIn" /></a>
+  <a href="mailto:GitHub@nicoegerer.de"><img src="https://img.shields.io/badge/GitHub%40nicoegerer.de-161b22?style=for-the-badge&labelColor=161b22&color=161b22&logo=gmail&logoColor=58a6ff" alt="GitHub@nicoegerer.de" /></a>
+  <a href="https://jumpjump.nicoegerer.de/"><img src="https://img.shields.io/badge/Play%20JumpJump-161b22?style=for-the-badge&labelColor=161b22&color=161b22&logo=webassembly&logoColor=58a6ff" alt="Play JumpJump" /></a>
+</p>
+
+<h3 align="center">Tech stack</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,cs,ts,qt,dotnet,react,nextjs,wasm,cmake,git,linux,windows&perline=12" alt="C++, C#, TypeScript, Qt, .NET, React, Next.js, WebAssembly, CMake, Git, Linux, Windows" />
+</p>
+
+<h3 align="center">Featured projects</h3>
+
+<p align="center">
+  <a href="https://github.com/nicoegerer/JumpJump"><img src="./profile/pin-jumpjump.svg" alt="JumpJump" height="120" /></a>
+  <a href="https://github.com/nicoegerer/ImageConverter"><img src="./profile/pin-imageconverter.svg" alt="ImageConverter" height="120" /></a>
+  <a href="https://github.com/nicoegerer/GarminTool"><img src="./profile/pin-garmintool.svg" alt="GarminTool" height="120" /></a>
+</p>
+
+<h3 align="center">GitHub stats</h3>
+
+<p align="center">
+  <img src="./profile/stats.svg" alt="GitHub stats" height="170" />
+  <img src="./profile/top-langs.svg" alt="Top languages" height="170" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/snake.svg" />
+    <img alt="Contribution snake" src="./profile/snake.svg" />
+  </picture>
+</p>
