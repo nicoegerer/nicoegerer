@@ -9,7 +9,7 @@
   </g>
   <text x="66.0" y="83" text-anchor="middle" font-size="18" font-weight="800" fill="#a371f7">A</text>
   <text x="66.0" y="108" text-anchor="middle" font-size="13" font-weight="600" fill="#e6edf3">Commits</text>
-  <text x="66.0" y="128" text-anchor="middle" font-size="12" fill="#8b949e">132</text>
+  <text x="66.0" y="128" text-anchor="middle" font-size="12" fill="#8b949e">134</text>
 </g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.12s" dur=".5s" fill="freeze"/>
   <rect x="142.5" y=".5" width="131" height="149" rx="12" fill="#0d1117" stroke="#30363d"/>
   <linearGradient id="cup1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a371f7"/><stop offset="1" stop-color="#5a32a3"/></linearGradient>
@@ -20,7 +20,7 @@
   </g>
   <text x="208.0" y="83" text-anchor="middle" font-size="18" font-weight="800" fill="#a371f7">A</text>
   <text x="208.0" y="108" text-anchor="middle" font-size="13" font-weight="600" fill="#e6edf3">Pull Requests</text>
-  <text x="208.0" y="128" text-anchor="middle" font-size="12" fill="#8b949e">23</text>
+  <text x="208.0" y="128" text-anchor="middle" font-size="12" fill="#8b949e">24</text>
 </g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.24s" dur=".5s" fill="freeze"/>
   <rect x="284.5" y=".5" width="131" height="149" rx="12" fill="#0d1117" stroke="#30363d"/>
   <linearGradient id="cup2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#1f4f99"/></linearGradient>
