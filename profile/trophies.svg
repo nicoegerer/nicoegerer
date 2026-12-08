@@ -9,7 +9,7 @@
   </g>
   <text x="66.0" y="83" text-anchor="middle" font-size="18" font-weight="800" fill="#a371f7">A</text>
   <text x="66.0" y="108" text-anchor="middle" font-size="13" font-weight="600" fill="#e6edf3">Commits</text>
-  <text x="66.0" y="128" text-anchor="middle" font-size="12" fill="#8b949e">150</text>
+  <text x="66.0" y="128" text-anchor="middle" font-size="12" fill="#8b949e">156</text>
 </g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.12s" dur=".5s" fill="freeze"/>
   <rect x="142.5" y=".5" width="131" height="149" rx="12" fill="#0d1117" stroke="#30363d"/>
   <linearGradient id="cup1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a371f7"/><stop offset="1" stop-color="#5a32a3"/></linearGradient>
@@ -20,18 +20,18 @@
   </g>
   <text x="208.0" y="83" text-anchor="middle" font-size="18" font-weight="800" fill="#a371f7">A</text>
   <text x="208.0" y="108" text-anchor="middle" font-size="13" font-weight="600" fill="#e6edf3">Pull Requests</text>
-  <text x="208.0" y="128" text-anchor="middle" font-size="12" fill="#8b949e">28</text>
+  <text x="208.0" y="128" text-anchor="middle" font-size="12" fill="#8b949e">30</text>
 </g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.24s" dur=".5s" fill="freeze"/>
   <rect x="284.5" y=".5" width="131" height="149" rx="12" fill="#0d1117" stroke="#30363d"/>
-  <linearGradient id="cup2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#1f4f99"/></linearGradient>
+  <linearGradient id="cup2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a371f7"/><stop offset="1" stop-color="#5a32a3"/></linearGradient>
   <g transform="translate(328.0,18)">
     <path d="M8 0h28v14c0 9-6 16-14 16S8 23 8 14z" fill="url(#cup2)"/>
-    <path d="M8 4H2v5c0 6 4 9 8 9M36 4h6v5c0 6-4 9-8 9" fill="none" stroke="#58a6ff" stroke-width="2.5"/>
-    <rect x="19" y="30" width="6" height="6" fill="#1f4f99"/><rect x="12" y="36" width="20" height="5" rx="2" fill="#58a6ff"/>
+    <path d="M8 4H2v5c0 6 4 9 8 9M36 4h6v5c0 6-4 9-8 9" fill="none" stroke="#a371f7" stroke-width="2.5"/>
+    <rect x="19" y="30" width="6" height="6" fill="#5a32a3"/><rect x="12" y="36" width="20" height="5" rx="2" fill="#a371f7"/>
   </g>
-  <text x="350.0" y="83" text-anchor="middle" font-size="18" font-weight="800" fill="#58a6ff">B</text>
+  <text x="350.0" y="83" text-anchor="middle" font-size="18" font-weight="800" fill="#a371f7">A</text>
   <text x="350.0" y="108" text-anchor="middle" font-size="13" font-weight="600" fill="#e6edf3">Issues</text>
-  <text x="350.0" y="128" text-anchor="middle" font-size="12" fill="#8b949e">19</text>
+  <text x="350.0" y="128" text-anchor="middle" font-size="12" fill="#8b949e">20</text>
 </g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.36s" dur=".5s" fill="freeze"/>
   <rect x="426.5" y=".5" width="131" height="149" rx="12" fill="#0d1117" stroke="#30363d"/>
   <linearGradient id="cup3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#1f4f99"/></linearGradient>
